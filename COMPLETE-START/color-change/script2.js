@@ -11,3 +11,8 @@ backcolors.forEach(function(button){
         back.style.backgroundColor= button.id
     })
 })
+
+resett.addEventListener("click", function(){
+
+    back.style.backgroundColor="black"
+})
