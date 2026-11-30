@@ -16,3 +16,4 @@ resett.addEventListener("click", function(){
 
     back.style.backgroundColor="black"
 })
+
