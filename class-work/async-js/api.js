@@ -26,6 +26,7 @@ function showData(data){
 
     for(i=0; i<products.length;i++){
         console.log(products[i].title)
+        console.log(products[i].price)
     }
 
 }
