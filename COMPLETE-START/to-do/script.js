@@ -31,6 +31,8 @@ document.addEventListener("DOMContentLoaded", function(){
 
 function addTask(){
 
+    
+
 }
 
 function deleteAll(){
