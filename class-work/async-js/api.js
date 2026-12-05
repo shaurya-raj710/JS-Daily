@@ -11,12 +11,24 @@ async function getData(){
     data = await respon.json()
     console.log("The data we get is : ",data)
 
-    let {products} = data
-    console.log(products)
-    console.log(products[0].title, products[0].price)
+    showData(data)
+
+    
 }
 
 // Note:  i waas not able to see anything in the console because i did not call the function
 
 getData()
+
+function showData(data){
+
+    let {products} = data
+
+    for(i=0; i<products.length;i++){
+        console.log(products[i].title)
+    }
+
+}
+
+
 
