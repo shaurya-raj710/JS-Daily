@@ -1,35 +1,30 @@
-let seconds =0
+// revising the logic of stop watch
+
+let dis = document.getElementById("display")
+
+let secs =0
 let timer = null
 
 function handleStart(){
-
-    if (timer !==null){
+    if (timer!==null){
         return
     }
 
     timer = setInterval(function(){
-        seconds++
-        document.getElementById("display").innerText=seconds
-
+        secs++
+        dis.innerText = secs
     },1000)
-
-
 }
 
 function handlePause(){
-
     clearInterval(timer)
-    timer =null
-
-
+    timer = null
 }
 
 function handleReset(){
-
-
     clearInterval(timer)
     timer = null
 
-    seconds =0
-    document.getElementById("display").innerText=seconds
+    secs =0
+    dis.innerHTML=secs
 }
